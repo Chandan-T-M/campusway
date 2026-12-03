@@ -1,0 +1,563 @@
+{
+  "users": [
+    {
+      "id": "cef385a6e15309ad4440128f",
+      "name": "Dr. Kavita Rao (Campus Admin)",
+      "email": "admin@campusway.edu",
+      "passwordHash": "$2b$10$PrbjrovxZ5oagIv7AKXSQ.LdVJxbiq4yYIHVvfG0PuIBjXQEcvgDy",
+      "role": "admin",
+      "department": "Campus Facilities & Operations",
+      "createdAt": "2026-11-17T14:16:41.517Z"
+    },
+    {
+      "id": "416bcfadd18254c03f99c96d",
+      "name": "Aarav Sharma",
+      "email": "student@campusway.edu",
+      "passwordHash": "$2b$10$9OISCzPrf9crPM3PM/zF1u6DU3MCvIIT1IXNoZQklJ/zELZGJVrEG",
+      "role": "student",
+      "department": "Computer Science & Engineering",
+      "createdAt": "2026-11-17T14:16:41.517Z"
+    },
+    {
+      "id": "044b56997a604482a2580d8f",
+      "name": "chandan",
+      "email": "chandantm11@gmail.com",
+      "passwordHash": "$2b$10$PIlYPArKAtwNjhhSoWZJNu2EFfkYoK.ublvZ44Jw28oyhmWJ0wS56",
+      "role": "faculty",
+      "department": "Computer Science & Engineering",
+      "createdAt": "2026-11-22T17:09:26.275Z"
+    }
+  ],
+  "locations": [
+    {
+      "id": "5828e83036d962996fc9369f",
+      "name": "Main Gate (NH 206 Sagar Road)",
+      "code": "GATE-01",
+      "category": "Gate",
+      "description": "Primary PESITM campus entrance on NH 206 Sagar Road, Kote Gangur, featuring security check-in, visitor pass kiosk, and campus shuttle stop.",
+      "coordinates": {
+        "lat": 13.9598,
+        "lng": 75.5082
+      },
+      "facilities": [
+        "24/7 Security Desk",
+        "Visitor Pass Counter",
+        "Campus Shuttle Stop",
+        "Directory Board"
+      ],
+      "isAccessible": true,
+      "openHours": "24 Hours",
+      "floorCount": 1,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "a8ad1c0604d0137baa7f09bb",
+      "name": "Parking Area & Bus Bay",
+      "code": "PARK-01",
+      "category": "Parking",
+      "description": "Dedicated student and faculty two-wheeler/four-wheeler parking zone and fleet bay for college buses serving Shivamogga and Bhadravathi.",
+      "coordinates": {
+        "lat": 13.9601,
+        "lng": 75.5074
+      },
+      "facilities": [
+        "College Bus Fleet Bay",
+        "Accessible Parking",
+        "Two-Wheeler Shed",
+        "Security Booth"
+      ],
+      "isAccessible": true,
+      "openHours": "06:30 AM - 09:30 PM",
+      "floorCount": 1,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "28b47d6bc7e858974dcc8193",
+      "name": "Administrative Block",
+      "code": "ADM-01",
+      "category": "Administration",
+      "description": "Main PESITM administration wing housing the Principal Office, Admissions Cell, Registrar, Examination Section, and Placement & Training Cell.",
+      "coordinates": {
+        "lat": 13.9607,
+        "lng": 75.5085
+      },
+      "facilities": [
+        "Principal Office",
+        "Admissions Desk",
+        "Placement Cell",
+        "Elevator Access",
+        "Reception Lounge"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 05:30 PM",
+      "floorCount": 3,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "53a76ecf26d93a5fdad94f16",
+      "name": "Central Library",
+      "code": "LIB-01",
+      "category": "Facility",
+      "description": "Central Library and Information Center equipped with engineering textbooks, IEEE & technical journals, digital e-library nodes, and quiet reading halls.",
+      "coordinates": {
+        "lat": 13.9612,
+        "lng": 75.5093
+      },
+      "facilities": [
+        "Digital E-Library",
+        "Reference Reading Hall",
+        "Journal Archives",
+        "Ramp & Lift",
+        "Reprography"
+      ],
+      "isAccessible": true,
+      "openHours": "08:00 AM - 08:30 PM",
+      "floorCount": 3,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "364b70708220cd02a95a36de",
+      "name": "Computer Science Department",
+      "code": "CSE-01",
+      "category": "Academic",
+      "description": "Academic wing for Computer Science & Engineering (CSE), Information Science (ISE), and AI & Data Science classrooms, seminar halls, and faculty cabins.",
+      "coordinates": {
+        "lat": 13.9618,
+        "lng": 75.5086
+      },
+      "facilities": [
+        "CSE & ISE Classrooms",
+        "AI & ML Seminar Hall",
+        "Faculty Cabins",
+        "Campus Wi-Fi",
+        "Elevator"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 06:00 PM",
+      "floorCount": 4,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "6b744313bd0af3c75351647a",
+      "name": "Electronics Department",
+      "code": "ECE-01",
+      "category": "Academic",
+      "description": "Department of Electronics & Communication (ECE) and Electrical & Electronics Engineering (EEE) with VLSI, IoT, and embedded systems laboratories.",
+      "coordinates": {
+        "lat": 13.962,
+        "lng": 75.5098
+      },
+      "facilities": [
+        "VLSI & Embedded Lab",
+        "EEE Machines Lab",
+        "Signal Processing Studio",
+        "Ramp Access"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 06:00 PM",
+      "floorCount": 3,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "219adbf87690a2603a9a44b5",
+      "name": "Computer Laboratory",
+      "code": "CLAB-01",
+      "category": "Academic",
+      "description": "Centralized high-speed computing center supporting programming labs, project development sprints, and online technical assessments.",
+      "coordinates": {
+        "lat": 13.9624,
+        "lng": 75.5091
+      },
+      "facilities": [
+        "High-Speed Workstations",
+        "Fiber Internet",
+        "Project Lab Wing",
+        "Technical Support Desk"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 07:30 PM",
+      "floorCount": 2,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "d75ed842db0e453484e11a41",
+      "name": "Canteen & Food Court",
+      "code": "CAFE-01",
+      "category": "Facility",
+      "description": "Hygienic campus cafeteria serving South Indian, North Indian, snacks, and beverages with shaded outdoor seating.",
+      "coordinates": {
+        "lat": 13.961,
+        "lng": 75.5103
+      },
+      "facilities": [
+        "Hot Meals & Snacks",
+        "Coffee & Refreshments",
+        "Drinking Water",
+        "Step-Free Dining Area"
+      ],
+      "isAccessible": true,
+      "openHours": "07:30 AM - 07:30 PM",
+      "floorCount": 1,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "124d60647d71cf398a213899",
+      "name": "Prerana Auditorium",
+      "code": "AUD-01",
+      "category": "Facility",
+      "description": "Prerana Convention Hall & Main Auditorium hosting technical symposia, cultural fests, orientation sessions, and campus recruitment drives.",
+      "coordinates": {
+        "lat": 13.9602,
+        "lng": 75.5099
+      },
+      "facilities": [
+        "Main Convention Hall",
+        "Acoustic Sound System",
+        "Green Rooms",
+        "Wheelchair Seating",
+        "First Aid"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 08:30 PM",
+      "floorCount": 2,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "9383dd14e3703c55fcbe5466",
+      "name": "Sports Ground & Gym",
+      "code": "SPRT-01",
+      "category": "Recreation",
+      "description": "Outdoor cricket ground, football field, basketball and volleyball courts alongside indoor games (chess, carrom, table tennis) and gymnasium.",
+      "coordinates": {
+        "lat": 13.9617,
+        "lng": 75.5112
+      },
+      "facilities": [
+        "Cricket & Football Field",
+        "Basketball & Volleyball Courts",
+        "Campus Gymnasium",
+        "Indoor Games Hall"
+      ],
+      "isAccessible": true,
+      "openHours": "06:00 AM - 08:00 PM",
+      "floorCount": 1,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "84770f2353c264c131493459",
+      "name": "Mechanical, Civil & MBA Block",
+      "code": "MCB-01",
+      "category": "Academic",
+      "description": "Academic and workshop complex housing Mechanical Engineering, Civil Engineering laboratories, CAD/CAM suites, and the MBA department.",
+      "coordinates": {
+        "lat": 13.9626,
+        "lng": 75.5105
+      },
+      "facilities": [
+        "Mechanical Workshops",
+        "Civil Testing Lab",
+        "MBA Lecture Halls",
+        "Ramp Access"
+      ],
+      "isAccessible": true,
+      "openHours": "08:30 AM - 06:00 PM",
+      "floorCount": 3,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "3b8a2255dc357d68fe32325b",
+      "name": "Hostel Complex (Boys & Girls)",
+      "code": "HSTL-01",
+      "category": "Facility",
+      "description": "On-campus residential hostels for boys and girls with 24/7 security, CCTV surveillance, Wi-Fi study rooms, and attached vegetarian dining mess.",
+      "coordinates": {
+        "lat": 13.9631,
+        "lng": 75.5095
+      },
+      "facilities": [
+        "Boys & Girls Hostels",
+        "Vegetarian Mess",
+        "Wi-Fi Study Rooms",
+        "24/7 Security & Wardens"
+      ],
+      "isAccessible": true,
+      "openHours": "24 Hours (Residents)",
+      "floorCount": 4,
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    }
+  ],
+  "paths": [
+    {
+      "id": "939efba591659bbde4bf5812",
+      "fromLocation": "5828e83036d962996fc9369f",
+      "toLocation": "a8ad1c0604d0137baa7f09bb",
+      "distance": 110,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Flat asphalt driveway along NH 206 frontage",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "0b4a84deaa4bbce34eec99e9",
+      "fromLocation": "5828e83036d962996fc9369f",
+      "toLocation": "28b47d6bc7e858974dcc8193",
+      "distance": 105,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Main shaded entrance avenue",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "6adaf7d9b9659171cc1f6fb0",
+      "fromLocation": "5828e83036d962996fc9369f",
+      "toLocation": "124d60647d71cf398a213899",
+      "distance": 190,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "South lawn walkway toward Prerana Convention Hall",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "48f24aa1b40fb16e30f3bfcf",
+      "fromLocation": "a8ad1c0604d0137baa7f09bb",
+      "toLocation": "28b47d6bc7e858974dcc8193",
+      "distance": 140,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "ramp_route",
+      "surfaceNote": "Accessible pedestrian ramp from bus bay",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "836bb3a300439f7f598a0e50",
+      "fromLocation": "28b47d6bc7e858974dcc8193",
+      "toLocation": "53a76ecf26d93a5fdad94f16",
+      "distance": 120,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "covered_corridor",
+      "surfaceNote": "Covered academic arcade to Central Library",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "b94f40fdd4451ce3ba49848e",
+      "fromLocation": "28b47d6bc7e858974dcc8193",
+      "toLocation": "364b70708220cd02a95a36de",
+      "distance": 135,
+      "isBidirectional": true,
+      "isAccessible": false,
+      "pathwayType": "stair_access",
+      "surfaceNote": "Direct courtyard stone steps to CSE wing",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "90623e0fd435511811f4230e",
+      "fromLocation": "28b47d6bc7e858974dcc8193",
+      "toLocation": "124d60647d71cf398a213899",
+      "distance": 165,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "East plaza pathway",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "267afa70c64f6d2277f44711",
+      "fromLocation": "53a76ecf26d93a5fdad94f16",
+      "toLocation": "364b70708220cd02a95a36de",
+      "distance": 105,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "ramp_route",
+      "surfaceNote": "Step-free ramp through central quad",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "586accc07d0a18fce26d2cf5",
+      "fromLocation": "53a76ecf26d93a5fdad94f16",
+      "toLocation": "6b744313bd0af3c75351647a",
+      "distance": 115,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "covered_corridor",
+      "surfaceNote": "Covered corridor to ECE & EEE wing",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "ba1bb25b240f5795cbf79638",
+      "fromLocation": "53a76ecf26d93a5fdad94f16",
+      "toLocation": "d75ed842db0e453484e11a41",
+      "distance": 120,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Central lawn footpath to Food Court",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "af9fdb7cce985f5ec00fd167",
+      "fromLocation": "53a76ecf26d93a5fdad94f16",
+      "toLocation": "124d60647d71cf398a213899",
+      "distance": 130,
+      "isBidirectional": true,
+      "isAccessible": false,
+      "pathwayType": "stair_access",
+      "surfaceNote": "Amphitheater terrace steps beside auditorium",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "e2fa2acd82c012eca42f5e95",
+      "fromLocation": "364b70708220cd02a95a36de",
+      "toLocation": "219adbf87690a2603a9a44b5",
+      "distance": 90,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "covered_corridor",
+      "surfaceNote": "Level skyway corridor to Computing Center",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "82cf2b0908483a70f7653983",
+      "fromLocation": "364b70708220cd02a95a36de",
+      "toLocation": "6b744313bd0af3c75351647a",
+      "distance": 135,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Engineering courtyard walkway",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "d4db7113e36cf804f44bf742",
+      "fromLocation": "6b744313bd0af3c75351647a",
+      "toLocation": "219adbf87690a2603a9a44b5",
+      "distance": 95,
+      "isBidirectional": true,
+      "isAccessible": false,
+      "pathwayType": "stair_access",
+      "surfaceNote": "North wing stairwell passage",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "2a23cfec68f582d88f23d677",
+      "fromLocation": "6b744313bd0af3c75351647a",
+      "toLocation": "84770f2353c264c131493459",
+      "distance": 105,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Level walkway to Mechanical & MBA wing",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "0052857b6ee46a8113d2c8d0",
+      "fromLocation": "6b744313bd0af3c75351647a",
+      "toLocation": "d75ed842db0e453484e11a41",
+      "distance": 130,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Tree-lined east walkway",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "3f82dc3e7a89bfa6be0cf2b4",
+      "fromLocation": "219adbf87690a2603a9a44b5",
+      "toLocation": "3b8a2255dc357d68fe32325b",
+      "distance": 95,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "North residential footpath",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "a29c98ed407d61a7a427af40",
+      "fromLocation": "84770f2353c264c131493459",
+      "toLocation": "3b8a2255dc357d68fe32325b",
+      "distance": 125,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Walkway past workshop courtyard",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "2a1b71f9dc4b4edb54931709",
+      "fromLocation": "84770f2353c264c131493459",
+      "toLocation": "9383dd14e3703c55fcbe5466",
+      "distance": 130,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Direct athletics lane to Sports Complex",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "f52ad806e912dff8f8d300fb",
+      "fromLocation": "d75ed842db0e453484e11a41",
+      "toLocation": "124d60647d71cf398a213899",
+      "distance": 110,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "ramp_route",
+      "surfaceNote": "Accessible plaza ramp behind cafeteria",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    },
+    {
+      "id": "820e7d875cd554d94d763366",
+      "fromLocation": "d75ed842db0e453484e11a41",
+      "toLocation": "9383dd14e3703c55fcbe5466",
+      "distance": 130,
+      "isBidirectional": true,
+      "isAccessible": true,
+      "pathwayType": "paved_walkway",
+      "surfaceNote": "Pedestrian path to sports pavilion",
+      "createdAt": "2026-11-17T14:27:15.528Z"
+    }
+  ],
+  "history": [
+    {
+      "userId": "044b56997a604482a2580d8f",
+      "userName": "chandan",
+      "userEmail": "chandantm11@gmail.com",
+      "startLocationId": "28b47d6bc7e858974dcc8193",
+      "startLocationName": "Administrative Block",
+      "endLocationId": "124d60647d71cf398a213899",
+      "endLocationName": "Prerana Auditorium",
+      "totalDistance": 165,
+      "estimatedTimeMinutes": 2.1,
+      "accessibleOnly": false,
+      "pathNodes": [
+        "Administrative Block",
+        "Prerana Auditorium"
+      ],
+      "id": "1c45793d4541cceb88cc3484",
+      "createdAt": "2026-11-23T09:09:16.365Z"
+    },
+    {
+      "userName": "Guest Navigator",
+      "userEmail": "",
+      "startLocationId": "5828e83036d962996fc9369f",
+      "startLocationName": "Main Gate (NH 206 Sagar Road)",
+      "endLocationId": "3b8a2255dc357d68fe32325b",
+      "endLocationName": "Hostel Complex (Boys & Girls)",
+      "totalDistance": 515,
+      "estimatedTimeMinutes": 7.9,
+      "accessibleOnly": true,
+      "pathNodes": [
+        "Main Gate (NH 206 Sagar Road)",
+        "Administrative Block",
+        "Central Library",
+        "Computer Science Department",
+        "Computer Laboratory",
+        "Hostel Complex (Boys & Girls)"
+      ],
+      "id": "7794918a9d479847f1ea60be",
+      "createdAt": "2026-11-17T14:27:19.181Z"
+    }
+  ]
+}

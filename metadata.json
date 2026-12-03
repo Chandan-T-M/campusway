@@ -1,0 +1,6 @@
+{
+  "name": "CampusWay — Campus Navigation & Route Optimization",
+  "description": "Smart campus navigation and shortest-path route optimization system powered by Graph Theory, Dijkstra's Algorithm, and Leaflet interactive mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
